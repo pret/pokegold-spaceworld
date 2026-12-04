@@ -12678,6 +12678,10 @@ ROMX bank #54:
 	         $7d3b = Route2TextString4
 	         $7dbd = Route2TextString5
 	SECTION: $7ddd-$7fff ($0223 bytes) ["Bank 36 Overdump"]
+	         $7de7 = Unreferenced_Corrupt_Route2TextString3_NonDemo
+	         $7e85 = Unreferenced_Corrupt_Route2TextString4_NonDemo
+	         $7ecd = Unreferenced_Corrupt_Route2TextString5
+	         $7eed = Unreferenced_Corrupt_Route2TextString5_Older
 	TOTAL EMPTY: $0000 bytes
 
 ROMX bank #55:

@@ -12374,6 +12374,10 @@
 36:7d23 Route2TextString3
 36:7d34 Route2TextString4
 36:7db5 Route2TextString5
+36:7de7 Unreferenced_Corrupt_Route2TextString3_NonDemo
+36:7e85 Unreferenced_Corrupt_Route2TextString4_NonDemo
+36:7ecd Unreferenced_Corrupt_Route2TextString5
+36:7eed Unreferenced_Corrupt_Route2TextString5_Older
 37:4000 DeptStore_GFX
 37:4600 DeptStore_Meta
 37:4a00 DeptStore_Coll
