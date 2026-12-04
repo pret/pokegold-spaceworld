@@ -738,7 +738,7 @@ Link_ConvertPartyStruct1to2:
 	ld d, h
 	ld e, l
 	ld bc, wEnemyMoveStructPower
-	ld hl, wBattle
+	ld hl, wLinkReceivedMail
 	ld a, c
 	ld [hli], a
 	ld [hl], b
@@ -789,7 +789,7 @@ Link_ConvertPartyStruct1to2:
 	ld a, [de]
 	inc de
 	ld [hl], a
-	ld hl, wBattle
+	ld hl, wLinkReceivedMail
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
@@ -800,7 +800,7 @@ Link_ConvertPartyStruct1to2:
 	ld [hli], a
 	inc de
 	ld a, l
-	ld [wBattle], a
+	ld [wLinkReceivedMail], a
 	ld a, h
 	ld [wEnemyMoveStructEffect], a
 	push bc
@@ -1167,7 +1167,7 @@ LinkTrade_TradeStatsMenu:
 	jp c, LinkTrade
 	xor a
 	ld [wLinkPlayerSyncBuffer + 1], a
-	ld [wBattleAction], a
+	ld [wOtherPlayerLinkAction], a
 	ld a, [wCurOTTradePartyMon]
 	ld hl, wOTPartySpecies
 	ld c, a
@@ -1390,7 +1390,7 @@ PlaceTradeScreenTextbox:
 LinkTrade:
 	xor a
 	ld [wLinkPlayerSyncBuffer + 1], a
-	ld [wBattleAction], a
+	ld [wOtherPlayerLinkAction], a
 	hlcoord 0, 12
 	ld b, $04
 	ld c, $12
