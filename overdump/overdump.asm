@@ -992,8 +992,7 @@ endc
 
 SECTION "Bank 34 Overdump", ROMX
 
-if DEF(_SILVER) && !DEF(_DEBUG)
-else
+if DEF(_GOLD) || DEF(_DEBUG)
 INCLUDE "overdump/maps/SilentHillLabBackUnused.asm"
 INCLUDE "overdump/maps/SilentHillLabBack.asm"
 INCLUDE "overdump/maps/SilentHillLabBackUnused_Old.asm"
@@ -1053,8 +1052,7 @@ endc
 
 SECTION "Bank 36 Overdump", ROMX
 
-if DEF(_SILVER) && !DEF(_DEBUG)
-else
+if DEF(_GOLD) || DEF(_DEBUG)
 INCLUDE "overdump/maps/scripts/Route2.asm"
 endc
 
