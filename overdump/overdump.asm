@@ -1053,16 +1053,21 @@ endc
 
 SECTION "Bank 36 Overdump", ROMX
 
+if DEF(_SILVER) && !DEF(_DEBUG)
+else
+INCLUDE "overdump/maps/scripts/Route2.asm"
+endc
+
 if DEF(_DEBUG)
 	if DEF(_GOLD)
-	INCBIN "overdump/debug/bank36_gold.2bpp", 221
+	INCBIN "overdump/debug/bank36_gold.2bpp", 5
 	endc
 	if DEF(_SILVER)
-	INCBIN "overdump/debug/bank36_silver.2bpp", 213
+	INCBIN "overdump/debug/bank36_silver.2bpp", 5
 	endc
 else
 	if DEF(_GOLD)
-	INCBIN "overdump/bank36_gold.2bpp", 221
+	INCBIN "overdump/bank36_gold.2bpp", 5
 	endc
 	if DEF(_SILVER)
 	INCBIN "overdump/bank36_silver.2bpp", 213
